@@ -1,0 +1,24 @@
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Yerel arac durumu
+.wolf/
+.claude/
+
+# Veri ve ciktilar (depoya girmemeli — buyuk ve uretilmis)
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.zip
+*.tar.gz
+data/
+veri/
+__pycache__/
+*.pyc
+.venv/
+venv/
