@@ -5,7 +5,7 @@
 **Tarih:** 25 Temmuz 2026 · **Kapsam güncellemesi:** 11 Ağustos 2026 · **Durum:** Bible v0.20.
 **Uyarı:** Bu belge `COMPANY_BIBLE.md`'nin sadeleştirilmiş özetidir. Çeliştiklerinde **Bible geçerlidir**.
 
-> **En baştan, net olsun: ortada henüz ürün yok.** Yedi araştırma fazı tamamlandı, dokuz atılabilir teknik deney (spike) koşuldu. Kod yazılmadı, demo yok, müşteri yok. Bu belge "ne satıyoruz"u değil, **"ne inşa etmek üzereyiz ve iddiamız neye dayanıyor"u** anlatır. Bir müşteriye bugün var gibi anlatılırsa program biter.
+> **En baştan net olsun: program tasarım aşamasını tamamladı, inşa aşaması bilinçli olarak kapıya bağlı.** Yedi araştırma fazı bitti, dokuz atılabilir teknik deney koşuldu, mimari kararların tamamı gerekçesiyle kayıtlı. Kod yazımı tesadüfen değil, **kural gereği** başlamadı: mimari oturmadan inşaya geçilmesi yasak (ADR-100 kapı koşulları). Bu belge "bugün ne satıyoruz"u değil, **"neyi inşa etmeyi hedefliyoruz ve iddiamız neye dayanıyor"u** anlatır. Hedeflenen ilk gelir kapısı CBAM’dir ve ekonomisi hesaplanmıştır. Bir müşteriye bugün hazırmış gibi anlatılırsa program biter — anlatılacak şey hazır ürün değil, **savunulabilir plan**dır.
 
 ---
 
